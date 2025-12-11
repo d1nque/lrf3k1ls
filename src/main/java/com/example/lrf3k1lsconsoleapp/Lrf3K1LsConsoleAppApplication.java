@@ -5,6 +5,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 import java.util.Scanner;
 
+//Test
 @SpringBootApplication
 public class Lrf3K1LsConsoleAppApplication {
     // Поточна адреса пристрою
